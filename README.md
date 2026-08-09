@@ -29,4 +29,3 @@ This is an archival portfolio copy of my submitted coursework. The original note
 
 Course-provided raw datasets and pretrained weights are not redistributed here. In particular, the Lab 3 training dataset is hundreds of megabytes and exceeds normal GitHub file limits. See [`OMITTED_ASSETS.md`](./OMITTED_ASSETS.md) for the excluded inputs.
 
-For integrity checking, [`ORIGINAL_FILE_MANIFEST.tsv`](./ORIGINAL_FILE_MANIFEST.tsv) records SHA-256 hashes of every preserved submitted artifact.
