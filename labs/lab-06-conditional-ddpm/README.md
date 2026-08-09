@@ -21,3 +21,4 @@ A conditional Denoising Diffusion Probabilistic Model (DDPM) pipeline for genera
 - `Lab6_outputs_112006265.zip` — original generated-image submission archive
 
 Course-provided `digits.csv`, pretrained DDPM weights, classifier weights, and reference diagram are not redistributed in this portfolio copy.
+<img width="1152" height="732" alt="image (1)" src="https://github.com/user-attachments/assets/ed2a7f4f-0688-4bfa-a81b-b0f7f5a080af" />
